@@ -95,6 +95,7 @@ The unit of analysis is the **deployed agent system**, not only its neural weigh
 - [Automated Design of Agentic Systems: A Survey of Algorithms for Searching, Optimizing, and Evolving LLM Agents, Workflows, and Prompts](https://www.preprints.org/manuscript/202606.0238) (2026) - Compares search spaces, feedback signals, representations, transfer, cost, and safety across prompt optimizers, workflow search, and self-rewriting agents.
 - [The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement](https://arxiv.org/abs/2609.11873) (2026) - A roadmap from bounded agent adaptation toward systems that improve the machinery responsible for later improvements.
 - [Evolutionary Safety of Recursive Self-Improving AI](https://arxiv.org/abs/2609.31186) (2026) - Organizes safety risks across persistent agent state, model state, evaluation and environmental feedback, computational substrate, and meta-level update mechanisms, with state-, update-, trajectory-, and lineage-level evaluation. [![Project][project-badge]](https://chaunceykung.github.io/evolutionary-safety-rsi/ "Project")
+- [What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1) (2026) - Codes 56 autonomous research systems on seven axes and finds that only 4 gate paper-level claims before release.
 
 ## Foundations
 
