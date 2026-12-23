@@ -845,6 +845,7 @@ These systems can alter multiple parts of an agent or its harness, not just the 
 | [Self-HPO](https://github.com/MSR-Orchard/Self-HPO) | Coding-agent harness and model policy | Alternating harness search + policy RL + held-out transfer | [![Paper][paper-badge]](https://arxiv.org/abs/2610.22791 "Paper") · [![Models and data][models-data-badge]](https://huggingface.co/self-hpo "Models and data") |
 | [R²Orch](https://github.com/beita6969/R2Orch) | Orchestration policy, task proposer, and skill library | Recursive learnability + controlled skill withdrawal | [![Paper][paper-badge]](https://arxiv.org/abs/2610.22740 "Paper") |
 | [EvoIn](https://github.com/Fanshaoliu/EvoIn) | Temporary harness procedures and model policy | Validation + trace rewriting + fine-tuning | [![Paper][paper-badge]](https://arxiv.org/abs/2609.35290 "Paper") |
+| [AutoRef](https://github.com/KuOnoda/AutoRef) | Executable image-generation harness around a frozen generator and reasoning model | Separate feedback and selection tasks + beam search + held-out test | [![Paper][paper-badge]](https://arxiv.org/abs/2609.35530 "Paper") |
 
 ### Prompt, skill, memory, and context evolution
 
